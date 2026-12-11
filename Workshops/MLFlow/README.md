@@ -51,6 +51,11 @@ MLFLOW_TRACKING_URI=https://<adresse>.ngrok-free.dev python -m avec_ngrok.test_c
 
 ## Tests
 
+Les mêmes tests existent en deux versions :
+
 ```bash
-pytest
+pytest                                                   # tests_pytest/
+python -m unittest discover -s tests_unittest -t . -b -v # tests_unittest/
 ```
+
+Le dossier `Unittest/` contient le tutoriel Real Python sur unittest.
